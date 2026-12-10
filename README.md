@@ -61,8 +61,8 @@ Infrastructure built by engineers. Reliable compute, game server hosting, voice 
 
 ### Currently Building
 
-- [LordOfTheCorgis/docs](https://github.com/LordOfTheCorgis/docs) - 
 - [LordOfTheCorgis/lumix-website](https://github.com/LordOfTheCorgis/lumix-website) - 
+- [LordOfTheCorgis/docs](https://github.com/LordOfTheCorgis/docs) - 
 - [LordOfTheCorgis/kez-modifications](https://github.com/LordOfTheCorgis/kez-modifications) - 
 - [GDSCLSU/Github-Workshop-Fall-2026](https://github.com/GDSCLSU/Github-Workshop-Fall-2026) - This is the repository for the Github Workshop for the Fall of 2026 for the Google Developer&#39;s Group @ LSU.
 - [LordOfTheCorgis/subway-surfers-workout](https://github.com/LordOfTheCorgis/subway-surfers-workout) - 
