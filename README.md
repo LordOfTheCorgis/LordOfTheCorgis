@@ -57,7 +57,6 @@ Infrastructure built by engineers. Reliable compute, game server hosting, voice 
 - [Terms: EU/EEA/UK withdrawal-right waiver (immediate performance)](https://github.com/LordOfTheCorgis/lumix-website/pull/12) on [LordOfTheCorgis/lumix-website](https://github.com/LordOfTheCorgis/lumix-website)
 - [Add &#34;What happens after you pay&#34; section to every game page](https://github.com/LordOfTheCorgis/lumix-website/pull/11) on [LordOfTheCorgis/lumix-website](https://github.com/LordOfTheCorgis/lumix-website)
 - [docs: onboarding guide &#43; CLAUDE.md for redesign](https://github.com/LordOfTheCorgis/lumix-website/pull/10) on [LordOfTheCorgis/lumix-website](https://github.com/LordOfTheCorgis/lumix-website)
-- [docs: onboarding guide &#43; CLAUDE.md for main](https://github.com/LordOfTheCorgis/lumix-website/pull/9) on [LordOfTheCorgis/lumix-website](https://github.com/LordOfTheCorgis/lumix-website)
 
 ### Currently Building
 
